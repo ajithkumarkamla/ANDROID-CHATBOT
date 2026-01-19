@@ -65,5 +65,45 @@ graph TD
 
 ---
 
-## 6. Conclusion
+## 6. Project Dependencies
+
+### 6.1 Backend Dependencies (Python/Django)
+- **Django (5.1.5)**: The primary web framework.
+- **Django REST Framework (3.15.2)**: For building the API.
+- **Django CORS Headers (4.6.0)**: To handle Cross-Origin Resource Sharing.
+- **Requests (2.32.3)**: For making HTTP requests.
+- **SQLParse (0.5.3)**: For SQL formatting and parsing.
+
+### 6.2 Frontend Dependencies (React)
+- **React (19.2.0)**: UI library.
+- **Axios (1.13.2)**: For API calls.
+- **Framer Motion (12.27.0)**: For smooth animations.
+- **Lucide React (0.562.0)**: For modern iconography.
+- **React Router Dom (7.12.0)**: For client-side routing.
+
+---
+
+## 7. Installation & Prerequisites
+To run this project locally, ensure you have the following installed:
+- **Python 3.10+**
+- **Node.js 18+**
+- **NPM or Yarn**
+
+1. **Backend Setup**:
+   ```bash
+   pip install django djangorestframework django-cors-headers requests
+   python manage.py migrate
+   python manage.py runserver
+   ```
+
+2. **Frontend Setup**:
+   ```bash
+   cd frontend
+   npm install
+   npm run dev
+   ```
+
+---
+
+## 8. Conclusion
 This project demonstrates the effective integration of Python-based intelligence with modern web technologies. It serves as a robust foundation for building industrial-grade AI assistants that can be scaled to support voice recognition, machine learning models, and multi-channel deployment (Android, iOS, Web).
