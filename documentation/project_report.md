@@ -26,6 +26,9 @@ The application follows a standard Client-Server architecture:
 ## 3. NLP Engine & Workflow
 The chatbot employs a logic-driven NLP engine to process user input:
 
+### 3.1 Interaction Flowchart
+![Chatbot Flowchart](file:///d:/COLLEGE%20PROJECT/ANDROID%20CHATBOT%20-7/documentation/chatbot_flowchart.png)
+
 ```mermaid
 graph TD
     A[User Input/Text] --> B[NLP Preprocessing]
